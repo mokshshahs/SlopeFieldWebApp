@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slope Field Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/mathjs@15.3.0/lib/browser/math.js"></script>
+</head>
+<body>
+
+    <h1>Slope Field Calculator</h1>
+
+    <p>Enter a differential equation and select your graphing bounds.</p>
+
+    <div class="controls">
+
+        <div class="equation">
+            <label for="equation">dy/dx = </label>
+            <input type="text" id="equation" value="x-y">
+        </div>
+
+        <div class="bounds">
+
+            <label for="xMin">X Min:</label>
+            <input type="number" id="xMin" value="-15">
+
+            <label for="xMax">X Max:</label>
+            <input type="number" id="xMax" value="15">
+
+            <label for="yMin">Y Min:</label>
+            <input type="number" id="yMin" value="-15">
+
+            <label for="yMax">Y Max:</label>
+            <input type="number" id="yMax" value="15">
+
+        </div>
+
+        <button id="generate">Generate Slope Field</button>
+        <button id="reset">Reset Bounds</button>
+
+    </div>
+
+    <p id="error"></p>
+
+    <canvas id="graph" width="700" height="700"></canvas>
+
+    <div class="legend">
+        <span class="positive">Positive Slope</span>
+        <span class="negative">Negative Slope</span>
+        <span class="zero">Zero Slope</span>
+    </div>
+
+    <p id="result">Click anywhere on the graph to calculate the slope.</p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
